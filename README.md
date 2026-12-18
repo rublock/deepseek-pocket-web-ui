@@ -42,7 +42,7 @@ Create a `.local.yml` file in the project root (next to `manage.py`) based on `l
 ```yaml
 deepseek:
   api_key: "your-deepseek-api-key"
-  base_url: "https://deepseek.com"
+  base_url: "https://api.deepseek.com"
   model: "deepseek-flash"
 ```
 
