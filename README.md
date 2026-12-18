@@ -22,7 +22,7 @@ A lightweight, self-hosted web interface for chatting with **DeepSeek AI models*
 ### 1. Clone the repository
 ```bash
 git clone git@github.com:rublock/deepseek-pocket-web-ui.git
-cd deepseek-pocket-web-ui.git
+cd deepseek-pocket-web-ui
 ```
 
 ### 2. Create and activate a virtual environment
